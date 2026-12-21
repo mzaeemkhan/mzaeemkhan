@@ -24,8 +24,8 @@
 ### Selected earlier work
 
 - **GrocerKey**: grocery e-commerce for US retailers. Order modification (EBT, credit, gift, tips), phased rollouts, peak-traffic performance.
-- **WinRest POS**: integrations with Uber Eats, Clover, Moneris and Flyt on a 20+ year old codebase.
-- **Dialoct**: lawyer-client platform on Xamarin with Twilio VoIP.
+- **WinRest POS** (Atrule): integrations with Uber Eats, Clover, Moneris and Flyt on a 20+ year old codebase.
+- **Dialoct** (Atrule): lawyer-client platform on Xamarin with Twilio VoIP.
 - **Atrule Technologies**: led the team that shipped 15+ Flutter and Android apps.
 - **Shamim & Co** (Pepsi Cola franchise, South Punjab): enterprise MIS for primary sales, automated yearly closing, HR salary system.
 
@@ -45,7 +45,7 @@ Case studies and screenshots: **[mzaeemkhan.com](https://mzaeemkhan.com)**
 | 2023 – Present | Freelance / Upwork (NeonO, Pt Pal) | Senior Product Engineer |
 | 2022 – 2023 | GrocerKey (Point Pickup Technologies) | Full Stack Developer |
 | 2020 – 2022 | Atrule Technologies | Tech Lead |
-| 2017 – 2020 | Software house (WinRest POS, Dialoct) | Senior Software Engineer |
+| 2017 – 2020 | Atrule Technologies | Senior Software Engineer |
 | 2014 – 2017 | Shamim & Co (Pepsi Cola franchise, South Punjab) | Senior Software Engineer |
 | 2012 – 2014 | Green Fin Technologies | Junior Software Engineer |
 | 2011 – 2012 | Artgun Technical Center (US client, remote) | .NET Developer |
